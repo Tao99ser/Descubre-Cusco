@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="description" content="Turismo en Cusco: descubre Machu Picchu, la Laguna Humantay, la Montaña de 7 Colores y el Centro Histórico. Vive experiencias de aventura, cultura y naturaleza con nuestra galería interactiva.">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cusco Turismo</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Zilla+Slab:wght@400;600;700&display=swap"
+      as="style" onload="this.rel='stylesheet'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Zilla+Slab:wght@400;600;700&display=swap" rel="stylesheet"></noscript>
+
+  <link rel="preload"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+      as="style" onload="this.rel='stylesheet'">
+  <noscript><link rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"></noscript>
+
+  <link rel="stylesheet" href="CSS/estilos.css" />
+  <link rel="preload" as="image" href="Imágenes/Cusco.webp" imagesrcset="Imágenes/Cusco.webp 1600w" imagesizes="100vw" fetchpriority="high">
+
+</head>
+
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header>
+    <h1>Cusco</h1>
+
+    <div class="right">
+      <nav aria-label="Navegación principal">
+        <ul>
+          <li class="has-submenu">
+            <a href="aventura.html">Aventura</a>
+
+            <ul class="submenu">
+              <li><a href="#">Trekking</a></li>
+              <li><a href="#">Rafting</a></li>
+              <li><a href="#">Parapente</a></li>
+            </ul>
+          </li>
+
+          <li><a href="cultural.html">Cultura e Historia</a></li>
+          <li><a href="natural.html">Naturaleza</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <div class="idioma">
+        <a href="#" lang="es">ES</a> | <a href="#" lang="en">EN</a>
+      </div>
+    </div>
+  </header>
+
+ <section class="hero" aria-labelledby="hero-title">
+
+  <div class="hero-slider slider">
+    <img src="Imágenes/Cusco.webp" class="slide activa" alt="Cusco panorámico">
+    <img src="Imágenes/Machu picchu.webp" class="slide" alt="Machu Picchu">
+    <img src="Imágenes/Laguna Humantay.webp" class="slide" alt="Laguna Humantay">
+  </div>
+
+  <div class="hero-content">
+    <h1 id="hero-title">Bienvenidos a Cusco</h1>
+    <p class="lead">Aventura, naturaleza, cultura e historia en la capital andina.</p>
+    <p class="lead" lang="en">Adventure, nature, culture, and history in the Andean capital.</p>
+    <a class="btn" href="#descubre">Explora Cusco</a>
+  </div>
+
+</section>
+
+  <p id="mensaje-dinamico"></p>
+
+  <main id="contenido">
+    <section id="descubre" aria-labelledby="descubre-title">
+      <h2 id="descubre-title">Descubre Cusco</h2>
+
+      <div class="features-3">
+        <article class="feature">
+          <i class="bi bi-geo-alt"></i>
+          <div class="feature-text">
+            <h3>Aventura</h3>
+            <p>Rutas de trekking, rafting y parapente en los Andes.</p>
+          </div>
+        </article>
+
+        <article class="feature">
+          <i class="bi bi-bank" aria-hidden="true"></i>
+          <div class="feature-text">
+            <h3>Cultura e Historia</h3>
+            <p>Patrimonio inca, templos y festivales.</p>
+          </div>
+        </article>
+
+        <article class="feature">
+          <i class="bi bi-tree" aria-hidden="true"></i>
+          <div class="feature-text">
+            <h3>Naturaleza</h3>
+            <p>Lagunas, fauna andina y paisajes únicos.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="populares" aria-labelledby="populares-title">
+      <h2 id="populares-title">Lugares más visitados</h2>
+
+      <div class="popular-list">
+        
+        <article class="popular-card">
+          <figure class="popular-media">
+            <img src="Imágenes/Machu picchu.webp" alt="Vista de Machu Picchu entre montañas" />
+          </figure>
+          <div class="popular-content">
+            <h3>Machu Picchu</h3>
+            <p>Patrimonio de la humanidad.</p>
+            <a href="#machu" aria-label="Ver más sobre Machu Picchu">Ver más</a>
+          </div>
+        </article>
+
+        <article class="popular-card">
+          <figure class="popular-media">
+            <img src="Imágenes/Laguna Humantay.webp" alt="Laguna Humantay de aguas turquesa" />
+          </figure>
+          <div class="popular-content">
+            <h3>Laguna Humantay</h3>
+            <p>Espejo de agua turquesa al pie de glaciares, acceso por ruta de trekking.</p>
+            <a href="#humantay" aria-label="Ver más sobre Laguna Humantay">Ver más</a>
+          </div>
+        </article>
+
+        <article class="popular-card">
+          <figure class="popular-media">
+            <img src="Imágenes/Plaza.webp" alt="Plaza de Armas de Cusco y su catedral" />
+          </figure>
+          <div class="popular-content">
+            <h3>Centro Histórico</h3>
+            <p>Plaza de Armas, Catedral, calles coloniales y vida cultural cusqueña.</p>
+            <a href="#centro" aria-label="Ver más sobre el Centro Histórico de Cusco">Ver más</a>
+          </div>
+        </article>
+
+        <article class="popular-card">
+          <figure class="popular-media">
+            <img src="Imágenes/Montaña.webp" alt="Montaña de 7 Colores con sus franjas minerales" />
+          </figure>
+          <div class="popular-content">
+            <h3>Montaña de los 7 Colores</h3>
+            <p>Paisaje andino multicolor resultado de la mineralogía del terreno.</p>
+            <a href="#siete" aria-label="Ver más sobre la Montaña de Siete Colores">Ver más</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+<section class="redes" aria-labelledby="redes-title">
+  <h2 id="redes-title">Síguenos en redes sociales</h2>
+  <p>Conéctate con nosotros y descubre más aventuras en Cusco</p>
+
+  <div class="social-links">
+
+    <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+      <i class="bi bi-facebook"></i>
+    </a>
+
+    <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+      <i class="bi bi-instagram" aria-hidden="true"></i>
+    </a>
+
+    <a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+      <i class="bi bi-tiktok"></i>
+    </a>
+
+    <a href="https://twitter.com/" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)">
+      <i class="bi bi-twitter-x"></i>
+    </a>
+
+  </div>
+</section>
+
+  <footer>
+    <p>&copy; 2025 Cusco Turismo | Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="JS/app.js"></script>
+
+</body>
+</html>
