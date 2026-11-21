@@ -26,7 +26,7 @@
 <body>
   <a class="skip-link" href="#contenido">Saltar al contenido</a>
   <header>
-    <h1>Cusco</h1>
+    <a class="site-brand" href="index.html" aria-label="Cusco Turismo, ir al inicio">Cusco</a>
 
     <div class="right">
       <nav aria-label="Navegación principal">
@@ -35,9 +35,9 @@
             <a href="aventura.html">Aventura</a>
 
             <ul class="submenu">
-              <li><a href="#">Trekking</a></li>
-              <li><a href="#">Rafting</a></li>
-              <li><a href="#">Parapente</a></li>
+              <li><a href="aventura.html#trekking">Trekking</a></li>
+              <li><a href="aventura.html#rafting">Rafting</a></li>
+              <li><a href="aventura.html#parapente">Parapente</a></li>
             </ul>
           </li>
 
@@ -47,8 +47,10 @@
         </ul>
       </nav>
 
-      <div class="idioma">
-        <a href="#" lang="es">ES</a> | <a href="#" lang="en">EN</a>
+      <div class="idioma" aria-label="Selector de idioma">
+        <button type="button" data-lang="es" aria-pressed="true">ES</button>
+        <span aria-hidden="true">|</span>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
       </div>
     </div>
   </header>
@@ -62,10 +64,9 @@
   </div>
 
   <div class="hero-content">
-    <h1 id="hero-title">Bienvenidos a Cusco</h1>
-    <p class="lead">Aventura, naturaleza, cultura e historia en la capital andina.</p>
-    <p class="lead" lang="en">Adventure, nature, culture, and history in the Andean capital.</p>
-    <a class="btn" href="#descubre">Explora Cusco</a>
+    <h1 id="hero-title" data-i18n="home.heroTitle">Bienvenidos a Cusco</h1>
+    <p class="lead" data-i18n="home.heroLead">Aventura, naturaleza, cultura e historia en la capital andina.</p>
+    <a class="btn" href="#descubre" data-i18n="home.explore">Explora Cusco</a>
   </div>
 
 </section>
@@ -74,7 +75,7 @@
 
   <main id="contenido">
     <section id="descubre" aria-labelledby="descubre-title">
-      <h2 id="descubre-title">Descubre Cusco</h2>
+      <h2 id="descubre-title" data-i18n="home.discover">Descubre Cusco</h2>
 
       <div class="features-3">
         <article class="feature">
@@ -115,7 +116,7 @@
           <div class="popular-content">
             <h3>Machu Picchu</h3>
             <p>Patrimonio de la humanidad.</p>
-            <a href="#machu" aria-label="Ver más sobre Machu Picchu">Ver más</a>
+            <a class="popular-link" href="cultural.html#machu" aria-label="Ver más sobre Machu Picchu" data-i18n="common.more">Ver más</a>
           </div>
         </article>
 
@@ -126,7 +127,7 @@
           <div class="popular-content">
             <h3>Laguna Humantay</h3>
             <p>Espejo de agua turquesa al pie de glaciares, acceso por ruta de trekking.</p>
-            <a href="#humantay" aria-label="Ver más sobre Laguna Humantay">Ver más</a>
+            <a class="popular-link" href="natural.html#humantay" aria-label="Ver más sobre Laguna Humantay" data-i18n="common.more">Ver más</a>
           </div>
         </article>
 
@@ -137,7 +138,7 @@
           <div class="popular-content">
             <h3>Centro Histórico</h3>
             <p>Plaza de Armas, Catedral, calles coloniales y vida cultural cusqueña.</p>
-            <a href="#centro" aria-label="Ver más sobre el Centro Histórico de Cusco">Ver más</a>
+            <a class="popular-link" href="cultural.html#centro" aria-label="Ver más sobre el Centro Histórico de Cusco" data-i18n="common.more">Ver más</a>
           </div>
         </article>
 
@@ -148,7 +149,7 @@
           <div class="popular-content">
             <h3>Montaña de los 7 Colores</h3>
             <p>Paisaje andino multicolor resultado de la mineralogía del terreno.</p>
-            <a href="#siete" aria-label="Ver más sobre la Montaña de Siete Colores">Ver más</a>
+            <a class="popular-link" href="natural.html#siete" aria-label="Ver más sobre la Montaña de Siete Colores" data-i18n="common.more">Ver más</a>
           </div>
         </article>
       </div>
